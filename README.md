@@ -33,7 +33,7 @@ Simply put: I build, I swing, I sleep — all with a keyboard and a few mouse cl
   </tr>
 </table>
 
-<div align="center">
+<!-- <div align="center"> -->
 
   
 ## 🌐 Socials:
@@ -52,7 +52,7 @@ Simply put: I build, I swing, I sleep — all with a keyboard and a few mouse cl
     <img src="https://github-readme-stats.vercel.app/api?username=MickPaul24&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&bg_color=1e293b&title_color=6366f1&icon_color=8b5cf6&text_color=f1f5f9&border_color=6366f1" alt="GitHub Stats" style="border-radius: 15px;" /><br>
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MickPaul24&layout=compact&theme=radical&hide_border=true&bg_color=1e293b&title_color=6366f1&text_color=f1f5f9&border_color=6366f1" alt="Top Languages" style="border-radius: 15px;" />
   </div>
-</div>
+<!-- </div> -->
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
