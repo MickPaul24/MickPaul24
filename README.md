@@ -8,7 +8,7 @@
     <tr>
     <td align="center" >
   <!-- <img style="height:300px; object-fit: cover;" src="https://images.squarespace-cdn.com/content/v1/5769fc401b631bab1addb2ab/1541580611624-TE64QGKRJG8SWAIUS7NS/coding-freak.gif?utm_source=chatgpt.com" /> -->
-      <img style="height:300px; object-fit: cover;" src="https://cdnl.iconscout.com/lottie/premium/thumb/web-developer-animation-gif-download-3645913.gif?utm_source=chatgpt.com" />
+      <img style="width: 100%; object-fit: cover;" src="https://cdnl.iconscout.com/lottie/premium/thumb/web-developer-animation-gif-download-3645913.gif?utm_source=chatgpt.com" />
 </td>
   </tr>
   <tr>
