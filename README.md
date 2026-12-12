@@ -73,4 +73,4 @@ Simply put: I build, I swing, I sleep — all with a keyboard and a few mouse cl
 
 ---
 
-### 🔥 Powered by Growing Pains.
+### 🔥 Powered by Growing Pains..
