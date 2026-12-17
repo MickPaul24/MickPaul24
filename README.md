@@ -73,8 +73,8 @@ Simply put: I build, I swing, I sleep — all with a keyboard and a few mouse cl
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mickpaul-kuteesa-b7a0bb333" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:mickalexan24@gmail.com"><img alt="Email" src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)" /></a>
-  <a href="https://github.com/MickPaul24"><img alt="GitHub" src="[https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-121011?logo=github&logoColor=white)" /></a>
+  <a href="mailto:mickalexan24@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/MickPaul24"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-121011?logo=github&logoColor=white" /></a>
 </p>
 
 ---
