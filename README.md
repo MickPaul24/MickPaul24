@@ -68,7 +68,7 @@ Simply put: I build, I swing, I sleep — all with a keyboard and a few mouse cl
 
 <center>
 ### 📢 Connect With Me 📢
-</center>
+
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mickpaul-kuteesa-b7a0bb333" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white"/></a>
