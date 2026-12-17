@@ -36,8 +36,6 @@ Simply put: I build, I swing, I sleep — all with a keyboard and a few mouse cl
 <!-- <div align="center"> -->
 
   
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mickpaul-kuteesa-b7a0bb333) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mickalexan24@gmail.com) 
 
 # 💻 Tech Stack
 
@@ -68,8 +66,9 @@ Simply put: I build, I swing, I sleep — all with a keyboard and a few mouse cl
 
 
 
-
-### 📢 Connect With Me
+<center>
+### 📢 Connect With Me 📢
+</center>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mickpaul-kuteesa-b7a0bb333" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white"/></a>
