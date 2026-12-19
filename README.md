@@ -27,7 +27,7 @@
 🎨 <b>Tools?</b> Git/Github, Vercel, Canva, VSCode, VisualStudio <br>
 🧠 <b>OS of choice?</b> Windows. Somewhat Linux.<br><br>
 
-Simply put: I build, I swing, I sleep — all with a keyboard and a few mouse clicks.
+🔁Simply put: I build, I scalp, I push — all with a keyboard and touch pad.
 
 </td>
   </tr>
